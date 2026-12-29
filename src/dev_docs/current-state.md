@@ -23,7 +23,7 @@
   generated UTF-8 output, and that the settings page loads no remote files.
 - The build warns that `package.json declares no usesPermissions`. This is
   expected (coredevices/pebble-tool#111): the app needs none.
-- CI pins its Actions, Pebble Tool 5.5.1, Pebble SDK 4.44, and Terser 5.51.2.
+- CI pins its Actions, Pebble Tool 5.5.1 (which needs uv, also pinned), Pebble SDK 4.44, and Terser 5.51.2.
   It has read-only permissions except for the separate `pbw-latest` publisher.
 
 ## Known gaps

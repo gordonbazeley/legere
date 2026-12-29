@@ -29,7 +29,7 @@ jobs:
       - name: Install JavaScript build dependencies
         run: npm ci
       - name: Install pebble-tool
-        run: pip install pebble-tool==5.5.1
+        run: pip install pebble-tool==5.5.1 uv==0.14.0
       - name: Install Pebble SDK
         run: pebble sdk install 4.44
       - name: Build
