@@ -20,12 +20,16 @@
 
 - `npm ci && pebble build && node tools/check.js`
 - `tools/check.js` verifies settings-hour clamping, startup re-sync, and
-  generated UTF-8 output.
-- CI pins its Actions, Pebble Tool 5.0.40, Pebble SDK 4.33.1, and Terser 5.51.2.
+  generated UTF-8 output, and that the settings page loads no remote files.
+- The build warns that `package.json declares no usesPermissions`. This is
+  expected (coredevices/pebble-tool#111): the app needs none.
+- CI pins its Actions, Pebble Tool 5.5.1, Pebble SDK 4.44, and Terser 5.51.2.
   It has read-only permissions except for the separate `pbw-latest` publisher.
 
 ## Known gaps
 
+- Confirm on a phone that the settings page saves and its GitHub and Ko-fi
+  links open under manifest version 2.
 - Validate French and German date labels on real hardware.
 - Validate dark-grey hour legibility and overlap on an unlit watch.
 - Store listing text and day/night screenshots are in `store/`; re-shoot after any layout change. Validate gabbro date row (20px) with French/German labels.

@@ -18,10 +18,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Legere · Settings</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet" />
 <style>
+  /* Alfa Slab One, only the glyphs in "Legere". Embedded because the page may
+     not load anything from the network: the app declares no permissions. */
+  @font-face { font-family: "Alfa Slab One"; src: url(data:font/woff;base64,d09GRgABAAAAAA6sABEAAAAAGVQAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAOAAAAABYAAAAWABEABUdQT1MAAA4YAAAAZQAAAJQsKCTvR1NVQgAADoAAAAApAAAAKrj6uPRPUy8yAAAEdAAAAEkAAABgaVRo/GNtYXAAAATAAAAAOwAAAEwBFQEFY3Z0IAAAC9AAAABUAAAAmENWCDJmcGdtAAAE/AAABjwAAA0WdmR/emdhc3AAAA34AAAACAAAAAgAAAAQZ2x5ZgAAAYAAAAJZAAADUPKFHZ5oZWFkAAAECAAAADYAAAA2DGj/n2hoZWEAAARUAAAAIAAAACQJBgOEaG10eAAABEAAAAAUAAAAFAxWAJpsb2NhAAAD/AAAAAwAAAAMAWgCO21heHAAAAPcAAAAIAAAACABfA4DbmFtZQAADCQAAAG9AAAESmmjimJwb3N0AAAN5AAAABMAAAAg/7gAMnByZXAAAAs4AAAAlgAAAKM5Nk5veJx1ks9qE1EUxs+5d+6dtDQpk8ydmKaZ6WTSSpuIkulELFRHKdJ2CnUhaEprXGgLgsUXsC4quKm2RQtdBhxcSh9AEHTh2ndwKQg+QOqZJPQPxbsYhm++Ofd8Hz9AMAHYKz4IaViNjtL3HoYOCAQQLzgisjVgzIw0EuQjHaVUcqkYjiUOFLD1P0szHAagiWmje1L6SNUPfMMLXOUZyZtZr+On1ZUfMX6L487N1WNaAjLHf9ldNgMKbAjDWQMZZpEztqjTXcgEPgVNgxZNdiK6k7ckcl7iS5YFYNmWXSzQr6aXq6T0fNWaCKYbft1SylWm5dcb15WUXi6YnvDKUqnP7fa7ty87X2r+7Oak92Z5pkQnc7C7e/D++bwc97KZds7BzaGy7bhDtNvgscle024lqMLH6MignrIKNTaAqHMqg9GK2mKxK/LzYrNnnxhAXUNNxy2JmsZaHBmjHIiliBKJxykUwhXU7tSJERJH4uZrwHn+orkZWrYNYFftqXGPdhs1cpXxyqBeoPiXgyR1EFDqcr+LfLd/U3pZ0vtFUDd/tivP7t/wC8v++sbGur9cwGxtb98u9c5vMx3nvGvVsfrhzs5hfWwu7rT3t3HPcZ+4TvcB0KMIqR8LvvfiZnIIgvgAtkg1zBejo0ukDp9TcaGYKNpZpdmvq5AAJVq6ZELkoxPQFFvqj/K6xLUS4pwufWINLlhDl5Dpf4BT+1lPswerBSpBNYFnpApWXvXq8ZUb+EECbqPh48/K0OTVW3MrnQ+1GmZH5302k5JfjTu3H8Txr3hh6so/rjh71gAAAAABAAAABQBZAAQATgAHAAIAMgBDAIsAAACqDRYABAABAAAAAABFAJMBIwGoAAEAAAACAACnvWP8Xw889QADA+gAAAAA1BDF9QAAAADUSPU3/sH+uQY2BNYAAAAHAAIAAAAAAAAC2gBaAo0AFAJSAA4CjgAKAg8AFHicY2BkYGDh+beZgYHN49/Bf81sZgxAERTACgCKNAWTeJxjYGGqYZzAwMrAwNTFFMHAwOANoRnjGIwYfYF8kBQMMDIggVDvcD+GAww+DEUsPP82MzCwXGN0h6lh0mHmAlIKDMwA7dgKGgAAAHicY2BgYGJgYGAGYhEgyQimWRgsgDQXAwdQjonBhyGVIZ2h6P9/oBic/X/r/7n/5/yfBNYBBQBYHw4RAHicrVZpd9NGFJW8ZSMbWWhRS8dMnKbRyKQUggEDQYrtQro4WytBaaU4SfcFutF9X/CveXLac+g3flrvG9kmgYSe9jQf/O7MuzNvnaeQoQQZ634lEGLprjG0vES51Ws+nbJoJgi3RXPdp1Qh+qvX6DUaDblh5fNkBGR4crFlmIYXug6ZikS47VBKiU1B9+qUmb7WmjH7vUqjQrmKn6d0IVi57udl3mr6gup1bC0ElqASo1IQiDhhR5s0g632StAc6+eYea/uC3jTjAT11/0QO4J1/YzmGc2HVhgEgUWmHQSSjLq/FQQOpZXAPZlCBM+yXt2nrHQpJ13EEZAZOpRREn6JzTi74QrWsMdW4gH/UjqsNCg9m4fSE03RhIF4LltAkMt+WLeilcCXQT4QtLDqQ2dxaG37DmUV9Xh2y0glmcphKV2JjEs3otTGNpkNeEHZWYd6lGBXB7zG3YyxIfgGWggDpoSL2tVe1eoZMLyKO5vv5r5P7a1Ff3KLacMFD3GHotKUEddF58uwOKckLDjZ8RLVkdFiYmLggOM0hVOGdT+03YcOKR1Qa6A/jWJbMh/M5h0aVHEqVaHNaNGhIQWiEHTIu8rHAaQb0CCvVrAaxMqhYVwzolMikIEG7NKQF4pmKGgISXNoRC2t+XFmczGYosEteduhUbW07C+tJptWHvtjev+wio1hb92Ph4c9MiOXhm3uWXSyGx/in0H8kDmJSqQLdT/m5CFat4n6stnZvMSxDrYSPR/BU+CdAJHU4H8Nu3tLdUABY8MYk8iWR8bFlmmaulZjyoiNVGXNp2HpigoNoPn6JRrOFSHM/zk6ahpDhus2w/hwzqY7tnUcaRpHbGO2QxMqNllOIs8sj6g4zfIxFWdYPq7iLMujKs6xtFTcw/IJFfeyfFLFfSyfUbKTd8qFyLAURTJv8ANxaHaXcrKrvJko7V3K6a7yVqI8pgwatP9DfE8hvmPwSyA+lnnEx/I44mMpER/LKcTHsoD4WE4jPpZPIz6WM4iPpVKirNvUUTA7GgoPtQ09XUo8PcW9WlTk2OTgFZ7AA6iJA6ooo5LkifhIhsXRz3VLa07Sidk4a05UfAwyDvDZ3Zl5WH1SidPa3+fAMysPG8Hr3Nc47xuTfxj8t3hRluKT5gQHdwoJgMf7O4xXEZUcOq2KR8oOzf8TFR3cAP0MamJMFkRR1PjlI5dXms2arGFU+PhEYLJiHMyb5sQ4UlrCiJqkEdAymJoFTaM+z95qFqUQ5SbuO7uXIorJXZTBDpiCQh4aC8v+TkqkhbWTmk4fDVwepL2YyVKzZRVP2HvwPYY8zJLvRsoLN9F9XrQJdcqLLOCQB9mDZyK4hfEuqyimhIUq4oPQVnDfPkZkMjIzmBIoQhadlX3oVtzIERW0E/itJ6Pyvi3U/lwnDwK72el2HmQZKTrfVVGv1ldljY1y9crd9HEw7Qwba35RlPHJZe/bm4L96pQgV8Dqyu6ve1K8/dq6XSnJvX1hlydep1Qh/wvwYMid8l7EoChyFqs04vl1C59MUQ6KcdEcxwO9tEe7YtX3aBf2PfuoE5cVlexHGXQVnbWb8I37C0EdSEVBi1TECU+HzL3ZqQm3pcRjKeKdJbcuYu7gE9Ih/osmrv1ffctR8IgqS0yhXR2SD9o+VjBbS3YnD1Wsztp52c5EO5Ju0DUEPZE8cPx7gbc8VqRTeM/PH7B/BdeZ42N0GviqojMQS5y3ChIsqviWdjL1guIWpiXAF1ULwwrgJQCTwcuqZeqdOoDeWWZOBWCFOQxWmcNgjTkM1tUOpt5loFeATI1eVTtmsucDJXsB80xG15in0XXmafQa8zS6wTY9gNfZJoM32CaDkG0yiJhTBdhgDoMGcxhsMofBlvbLBdrWfjF6U/vF6C3tF6O3tV+M3tF+MXpX+8XoPe0Xo/eR43PdAn6gV3QR8MMEXgL8iJOuVwtY3cRntM25lUDmfKw5ZpvzCQ6f7976qV7pE58lkE98nkCm38Y9bcIXCWTClwlkwlfglrv3fa1Xmv5NApn+bQKZ/h1OtgnfJ5AJPySQCT+Ce6F73096pek/J5DpvySQ6b/iZJvwWwKZ8HsCmXBH7fRlUp1/Vl2bercoPVW/3fkOO38DoWe6MnicY/DewXAiKGIjI2Nf5AbGnRwMHAzJBRsZ2J22uBvLMzNogZjbrTjUOIQ4mDkgPBc2AzYZNjCPy2kP3wHOAywHGJgZOIF8Xqc9DA5gCOYzM7hsVGHsCIzY4NARsZE5xWWjGoi3i6OBgZHFoSM5JAKkJBIItttwaHCIcDDzaO1g/N+6gaV3IxODy2bWFDYGFxcAGwMqEgAAeJxjYCAAvgDhJoZNzFwMDMxcTDoMDP+VWK7928ks8f8TswST1f9P/0VAfJg6xuj/d5HVMab+vwzkg9QpIatj5mJcC1WnCjbPnHEp1DwwHwDJ1y+oeJydU8tOAkEQrAGfUTl48OBpYoxRoyjGeFAPEhPjA0XFx9UVFlhFluyuGhO/wO/w7If4TR6saUZYCBpDNsPU9HT1o3oAkMIHklADowC+uJpYYZqnJk4gpaYsTmJbzVo8gEV1Y/EgptWbxUOYU+8WD2NffVo8glRi0uLRGB7DfEJbPB7DE0on9i1OYT1ZxS58NPCCAB4qqCKCxhpWkcEG0QUtLvcsaijDISoQObglyqMud6fk+rgjLgo7i0fuVdoChDzPS9SIWTaxwu9ZvjQZD7z3Gc/lqchd45XLY9wy7Ts9PBawRI9n+pgMGue8CbkCPPG3RMse/etSxwnrfJAKZ3rUP8OIv3dl4lbYh7EG1CNNRcy3hUsc4Zqxt1rsH26TudzF/Uu5Ts8r6SNkb6YDHcvafyZPJmBsET0cKuRSE+N9T5tPf41DHAvnR+fO839nZ15KM1t7AgXJEJFhMrqtemrcizzXZXZmao/EJelfy2RdYR8gJ2o1xDceOdcRwbyJbvUyrMssHausM29bnScuz2pWk5v2C3MkbxZngiPqoLs0CRnT/HsatIXMGEqstLz/Cu/z5Of64XwDMKKoUgAAAHicY2BmAIP/WxmMGLAAACzCAeoAAAEAAf//AA8AAQAAAAwAAAAAAAAAAgABAAEABAABAAB4nGNgZGBg4GJQYTBiYHJx8wlh4MtJLMlj4GNgAYoz/P/PAJJnzE4tymPgALHAmIWBCchjAurTAZIiYLVODFJAGSaQLiANUgPBIDEpsAoFoC2MDKwMCMAIlYfpYAaygTQAsjIIYgAAAHicY2BkYGDgYlBj0GBgcnHzCWHgy0ksyWOQYGABijP8/88ABwBtlwVdAAAA) format("woff"); }
   :root {
     --bg: #0a0a0a;
     --card: #151515;
@@ -52,10 +52,9 @@
   .card p:last-child { margin-bottom: 0; }
   .card a { color: var(--accent); text-decoration: none; font-weight: 600; }
   .card a:active { text-decoration: underline; }
-  .kofi { display: inline-block; margin-top: 4px; }
-  .kofi img { height: 36px; width: auto; display: block; }
   .btn { font: inherit; font-size: 15px; font-weight: 600; padding: 10px 18px; border-radius: 10px;
          border: 1px solid var(--line); background: #1f1f1f; color: var(--ink); cursor: pointer; }
+  .card a.btn { display: inline-block; color: var(--ink); }
   .btn:active { background: #2a2a2a; }
   .radio-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; cursor: pointer; }
   .radio-row input { width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
@@ -97,9 +96,7 @@
       <p class="seclabel">Support</p>
       <div class="card">
         <p>Legere is free and always will be. If it's earned a spot on your watch, you can say thanks with a coffee &mdash; entirely optional, hugely appreciated.</p>
-        <a class="kofi" href="https://ko-fi.com/gordonbazeley">
-          <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy me a coffee on Ko-fi" />
-        </a>
+        <a class="btn" href="https://ko-fi.com/gordonbazeley">Buy me a coffee on Ko-fi</a>
       </div>
     </section>
   </main>

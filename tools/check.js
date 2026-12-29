@@ -31,3 +31,7 @@ assert.strictEqual(sent.NightEnd, 23);
 var wrapper = fs.readFileSync('src/pkjs/settings-html.js', 'utf8');
 assert(wrapper.indexOf('\\u00b7') !== -1);
 assert(wrapper.indexOf('\\u00c2\\u00b7') === -1);
+
+// The app declares no permissions, so the settings page can't load remote files.
+var page = fs.readFileSync('src/pkjs/settings.html', 'utf8');
+assert(!/<link\b[^>]*href=["']?(https?:)?\/\/|\bsrc=["']?(https?:)?\/\/|url\(["']?(https?:)?\/\/|@import/i.test(page));

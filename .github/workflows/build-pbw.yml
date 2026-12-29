@@ -25,13 +25,13 @@ jobs:
         uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
         with:
           path: ~/.pebble-sdk
-          key: pebble-sdk-${{ runner.os }}-4.33.1
+          key: pebble-sdk-${{ runner.os }}-4.44
       - name: Install JavaScript build dependencies
         run: npm ci
       - name: Install pebble-tool
-        run: pip install pebble-tool==5.0.40
+        run: pip install pebble-tool==5.5.1
       - name: Install Pebble SDK
-        run: pebble sdk install 4.33.1
+        run: pebble sdk install 4.44
       - name: Build
         run: pebble build
       - name: Check settings handoff

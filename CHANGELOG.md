@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- CI now builds with Pebble SDK 4.44 and pebble-tool 5.5.1. The app uses
+  manifest version 2 and declares no permissions.
+- Settings page loads nothing from the network: the wordmark font is embedded
+  and the Ko-fi image is now a plain button link.
+
 - Cleanup: removed unused dim night ink, a single-use colour helper and an
   always-true guard in the phone-side night sync; `tools/check.js` now expects
   the on-by-default night settings to sync at startup.

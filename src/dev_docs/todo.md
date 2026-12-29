@@ -39,6 +39,13 @@ is the grill session captured in `decisions.md`.
   foot/head collision on `22:57` / `12:38` / `08:07`. If the hour is too dim,
   revert it to `GColorLightGray` and keep the −20 overlap.
 
+- [ ] **Follow system Dark Mode for Night colour.** Blocked until a public SDK
+  exports `dark_mode_service_*` (see `decisions.md`, 2026-12-29). Then remove the
+  three message keys, three persist keys, the hour window in `prv_is_night`, the
+  inbox handler, `syncNight` and the Night colour settings card. Decide first:
+  Dark Mode "On" makes the face always red, and watches on firmware without the
+  API need a fallback.
+
 ## Power hygiene (the real lever — see `architecture.md` → Power model)
 
 - [x] **Digit block on its own layer.** Done — `s_digits_layer` (0..`s_date_top`)

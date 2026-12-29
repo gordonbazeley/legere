@@ -378,3 +378,28 @@ default.
 
 **Migration:** Users who have saved a choice have a persisted/localStorage
 value and keep it. Users who never opened settings now get night mode on.
+
+## Manifest version 2 with no permissions — 2026-12-29
+
+**Chose:** Build with SDK 4.44's default manifest version 2 and declare no
+`usesPermissions`. The settings page embeds its wordmark font and uses a text
+button for Ko-fi instead of loading them from the network.
+
+**Why:** A version 2 app, including its settings page, only reaches domains it
+declares and the user allows. Asking for network access to decorate a settings
+page isn't worth the prompt. `pebble convert-manifest` would have declared
+four domains, so it was not used.
+
+**If links are blocked:** declare only `github.com` and `ko-fi.com`, with
+`"required": false`.
+
+## Night colour will follow system Dark Mode, not Quiet Time — 2026-12-29
+
+**Chose:** Keep the From/To hours until a public SDK exports
+`dark_mode_service_peek/subscribe/unsubscribe`, then replace them with it.
+Firmware 4.48 has the API (revision 113); SDK 4.44 does not.
+
+**Why:** Dark Mode (Off / On / Schedule) matches what the setting means, and
+it notifies the app of changes. Quiet Time is readable today through
+`quiet_time_is_active()`, but calendar events can turn it on during the day,
+which would turn the face red in meetings.
